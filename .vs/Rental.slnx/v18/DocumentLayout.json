@@ -1,7 +1,196 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Backend\\Rental\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|c:\\backend\\rental\\rental.infrastructure\\persistence\\configurations\\sitesettingsconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|solutionrelative:rental.infrastructure\\persistence\\configurations\\sitesettingsconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|c:\\backend\\rental\\rental.infrastructure\\persistence\\configurations\\roleconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|solutionrelative:rental.infrastructure\\persistence\\configurations\\roleconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|c:\\backend\\rental\\rental.infrastructure\\persistence\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|solutionrelative:rental.infrastructure\\persistence\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|c:\\backend\\rental\\rental.infrastructure\\persistence\\configurations\\contactmessageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|solutionrelative:rental.infrastructure\\persistence\\configurations\\contactmessageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|c:\\backend\\rental\\rental.infrastructure\\persistence\\configurations\\carimageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|solutionrelative:rental.infrastructure\\persistence\\configurations\\carimageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|c:\\backend\\rental\\rental.infrastructure\\persistence\\configurations\\serviceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|solutionrelative:rental.infrastructure\\persistence\\configurations\\serviceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|c:\\backend\\rental\\rental.infrastructure\\persistence\\configurations\\teammemberconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|solutionrelative:rental.infrastructure\\persistence\\configurations\\teammemberconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|c:\\backend\\rental\\rental.infrastructure\\persistence\\configurations\\blogpostconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|solutionrelative:rental.infrastructure\\persistence\\configurations\\blogpostconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|c:\\backend\\rental\\rental.infrastructure\\persistence\\configurations\\reviewconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|solutionrelative:rental.infrastructure\\persistence\\configurations\\reviewconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|c:\\backend\\rental\\rental.infrastructure\\persistence\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|solutionrelative:rental.infrastructure\\persistence\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|c:\\backend\\rental\\rental.infrastructure\\persistence\\configurations\\locationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|solutionrelative:rental.infrastructure\\persistence\\configurations\\locationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|c:\\backend\\rental\\rental.infrastructure\\persistence\\configurations\\reservationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|solutionrelative:rental.infrastructure\\persistence\\configurations\\reservationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|c:\\backend\\rental\\rental.infrastructure\\persistence\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|solutionrelative:rental.infrastructure\\persistence\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|c:\\backend\\rental\\rental.infrastructure\\persistence\\configurations\\carconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC3AD66B-0EFD-03FA-FD89-17A56D58FEEE}|Rental.Infrastructure\\Rental.Infrastructure.csproj|solutionrelative:rental.infrastructure\\persistence\\configurations\\carconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\interfaces\\services\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\interfaces\\services\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\interfaces\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\interfaces\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\interfaces\\services\\ireservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\interfaces\\services\\ireservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\interfaces\\services\\icarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\interfaces\\services\\icarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\validators\\auth\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\validators\\auth\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\validators\\auth\\logindtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\validators\\auth\\logindtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\validators\\reservation\\createreservationdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\validators\\reservation\\createreservationdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\validators\\car\\createcardtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\validators\\car\\createcardtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\auth\\userinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\auth\\userinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\auth\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\auth\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\blog\\blogpostdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\blog\\blogpostdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\blog\\blogpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\blog\\blogpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\review\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\review\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\review\\reviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\review\\reviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\customer\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\customer\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\location\\locationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\location\\locationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\category\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\category\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\category\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\category\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\reservation\\updatereservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\reservation\\updatereservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\reservation\\createreservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\reservation\\createreservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\reservation\\reservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\reservation\\reservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\car\\carsearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\car\\carsearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\car\\updatecardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\car\\updatecardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\car\\createcardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\car\\createcardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\car\\cardetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\car\\cardetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\car\\cardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\car\\cardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\common\\fileuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\common\\fileuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\common\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\common\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|c:\\backend\\rental\\rental.application\\dtos\\common\\paginatedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{258B2617-7CE3-2951-6B87-BD205649F81C}|Rental.Application\\Rental.Application.csproj|solutionrelative:rental.application\\dtos\\common\\paginatedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +198,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -18,6 +207,617 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SiteSettingsConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\SiteSettingsConfiguration.cs",
+              "RelativeDocumentMoniker": "Rental.Infrastructure\\Persistence\\Configurations\\SiteSettingsConfiguration.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\SiteSettingsConfiguration.cs",
+              "RelativeToolTip": "Rental.Infrastructure\\Persistence\\Configurations\\SiteSettingsConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:53:01.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RoleConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\RoleConfiguration.cs",
+              "RelativeDocumentMoniker": "Rental.Infrastructure\\Persistence\\Configurations\\RoleConfiguration.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\RoleConfiguration.cs",
+              "RelativeToolTip": "Rental.Infrastructure\\Persistence\\Configurations\\RoleConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:52:38.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "Rental.Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "RelativeToolTip": "Rental.Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:52:12.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ContactMessageConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\ContactMessageConfiguration.cs",
+              "RelativeDocumentMoniker": "Rental.Infrastructure\\Persistence\\Configurations\\ContactMessageConfiguration.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\ContactMessageConfiguration.cs",
+              "RelativeToolTip": "Rental.Infrastructure\\Persistence\\Configurations\\ContactMessageConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:30:52.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CarImageConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\CarImageConfiguration.cs",
+              "RelativeDocumentMoniker": "Rental.Infrastructure\\Persistence\\Configurations\\CarImageConfiguration.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\CarImageConfiguration.cs",
+              "RelativeToolTip": "Rental.Infrastructure\\Persistence\\Configurations\\CarImageConfiguration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:29:33.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ServiceConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\ServiceConfiguration.cs",
+              "RelativeDocumentMoniker": "Rental.Infrastructure\\Persistence\\Configurations\\ServiceConfiguration.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\ServiceConfiguration.cs",
+              "RelativeToolTip": "Rental.Infrastructure\\Persistence\\Configurations\\ServiceConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:28:25.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TeamMemberConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\TeamMemberConfiguration.cs",
+              "RelativeDocumentMoniker": "Rental.Infrastructure\\Persistence\\Configurations\\TeamMemberConfiguration.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\TeamMemberConfiguration.cs",
+              "RelativeToolTip": "Rental.Infrastructure\\Persistence\\Configurations\\TeamMemberConfiguration.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:25:20.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BlogPostConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\BlogPostConfiguration.cs",
+              "RelativeDocumentMoniker": "Rental.Infrastructure\\Persistence\\Configurations\\BlogPostConfiguration.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\BlogPostConfiguration.cs",
+              "RelativeToolTip": "Rental.Infrastructure\\Persistence\\Configurations\\BlogPostConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:23:30.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReviewConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\ReviewConfiguration.cs",
+              "RelativeDocumentMoniker": "Rental.Infrastructure\\Persistence\\Configurations\\ReviewConfiguration.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\ReviewConfiguration.cs",
+              "RelativeToolTip": "Rental.Infrastructure\\Persistence\\Configurations\\ReviewConfiguration.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:23:07.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomerConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\CustomerConfiguration.cs",
+              "RelativeDocumentMoniker": "Rental.Infrastructure\\Persistence\\Configurations\\CustomerConfiguration.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\CustomerConfiguration.cs",
+              "RelativeToolTip": "Rental.Infrastructure\\Persistence\\Configurations\\CustomerConfiguration.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:22:36.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LocationConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\LocationConfiguration.cs",
+              "RelativeDocumentMoniker": "Rental.Infrastructure\\Persistence\\Configurations\\LocationConfiguration.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\LocationConfiguration.cs",
+              "RelativeToolTip": "Rental.Infrastructure\\Persistence\\Configurations\\LocationConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:22:06.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReservationConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\ReservationConfiguration.cs",
+              "RelativeDocumentMoniker": "Rental.Infrastructure\\Persistence\\Configurations\\ReservationConfiguration.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\ReservationConfiguration.cs",
+              "RelativeToolTip": "Rental.Infrastructure\\Persistence\\Configurations\\ReservationConfiguration.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:21:30.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoryConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\CategoryConfiguration.cs",
+              "RelativeDocumentMoniker": "Rental.Infrastructure\\Persistence\\Configurations\\CategoryConfiguration.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\CategoryConfiguration.cs",
+              "RelativeToolTip": "Rental.Infrastructure\\Persistence\\Configurations\\CategoryConfiguration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:15:14.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CarConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\CarConfiguration.cs",
+              "RelativeDocumentMoniker": "Rental.Infrastructure\\Persistence\\Configurations\\CarConfiguration.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Infrastructure\\Persistence\\Configurations\\CarConfiguration.cs",
+              "RelativeToolTip": "Rental.Infrastructure\\Persistence\\Configurations\\CarConfiguration.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:13:47.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\Mappings\\MappingProfile.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "Rental.Application\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:10:54.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IFileService.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\Interfaces\\Services\\IFileService.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\Interfaces\\Services\\IFileService.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\Interfaces\\Services\\IFileService.cs",
+              "RelativeToolTip": "Rental.Application\\Interfaces\\Services\\IFileService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:10:19.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\Interfaces\\Services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\Interfaces\\Services\\IEmailService.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\Interfaces\\Services\\IEmailService.cs",
+              "RelativeToolTip": "Rental.Application\\Interfaces\\Services\\IEmailService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:10:03.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\Interfaces\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Rental.Application\\Interfaces\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA3wBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:09:44.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IReservationService.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\Interfaces\\Services\\IReservationService.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\Interfaces\\Services\\IReservationService.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\Interfaces\\Services\\IReservationService.cs",
+              "RelativeToolTip": "Rental.Application\\Interfaces\\Services\\IReservationService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:09:24.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ICarService.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\Interfaces\\Services\\ICarService.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\Interfaces\\Services\\ICarService.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\Interfaces\\Services\\ICarService.cs",
+              "RelativeToolTip": "Rental.Application\\Interfaces\\Services\\ICarService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:07:52.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RegisterDtoValidator.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "RelativeToolTip": "Rental.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:06:55.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginDtoValidator.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\Validators\\Auth\\LoginDtoValidator.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\Validators\\Auth\\LoginDtoValidator.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\Validators\\Auth\\LoginDtoValidator.cs",
+              "RelativeToolTip": "Rental.Application\\Validators\\Auth\\LoginDtoValidator.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:06:34.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateReservationDtoValidator.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\Validators\\Reservation\\CreateReservationDtoValidator.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\Validators\\Reservation\\CreateReservationDtoValidator.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\Validators\\Reservation\\CreateReservationDtoValidator.cs",
+              "RelativeToolTip": "Rental.Application\\Validators\\Reservation\\CreateReservationDtoValidator.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:05:59.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateCarDtoValidator.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\Validators\\Car\\CreateCarDtoValidator.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\Validators\\Car\\CreateCarDtoValidator.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\Validators\\Car\\CreateCarDtoValidator.cs",
+              "RelativeToolTip": "Rental.Application\\Validators\\Car\\CreateCarDtoValidator.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:05:00.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserInfoDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Auth\\UserInfoDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Auth\\UserInfoDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Auth\\UserInfoDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Auth\\UserInfoDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:04:09.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TokenDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Auth\\TokenDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Auth\\TokenDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Auth\\TokenDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Auth\\TokenDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:03:48.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:03:32.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:03:17.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BlogPostDetailDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Blog\\BlogPostDetailDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Blog\\BlogPostDetailDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Blog\\BlogPostDetailDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Blog\\BlogPostDetailDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:00:55.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BlogPostDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Blog\\BlogPostDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Blog\\BlogPostDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Blog\\BlogPostDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Blog\\BlogPostDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAzwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:00:35.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CreateReviewDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Review\\CreateReviewDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Review\\CreateReviewDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Review\\CreateReviewDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Review\\CreateReviewDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:00:10.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ReviewDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Review\\ReviewDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Review\\ReviewDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Review\\ReviewDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Review\\ReviewDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwBIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:59:21.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Customer\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Customer\\CustomerDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Customer\\CustomerDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Customer\\CustomerDto.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA3wBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:58:29.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "LocationDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Location\\LocationDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Location\\LocationDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Location\\LocationDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Location\\LocationDto.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA3wBQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:58:00.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CreateCategoryDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Category\\CreateCategoryDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Category\\CreateCategoryDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Category\\CreateCategoryDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Category\\CreateCategoryDto.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:57:36.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Category\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Category\\CategoryDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Category\\CategoryDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Category\\CategoryDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAzwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:57:22.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UpdateReservationDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Reservation\\UpdateReservationDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Reservation\\UpdateReservationDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Reservation\\UpdateReservationDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Reservation\\UpdateReservationDto.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:56:55.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CreateReservationDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Reservation\\CreateReservationDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Reservation\\CreateReservationDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Reservation\\CreateReservationDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Reservation\\CreateReservationDto.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:56:37.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ReservationDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Reservation\\ReservationDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Reservation\\ReservationDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Reservation\\ReservationDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Reservation\\ReservationDto.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAywCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:56:18.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CarSearchDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Car\\CarSearchDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Car\\CarSearchDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Car\\CarSearchDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Car\\CarSearchDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:53:16.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UpdateCarDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Car\\UpdateCarDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Car\\UpdateCarDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Car\\UpdateCarDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Car\\UpdateCarDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:53:01.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CreateCarDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Car\\CreateCarDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Car\\CreateCarDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Car\\CreateCarDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Car\\CreateCarDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:52:39.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CarDetailDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Car\\CarDetailDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Car\\CarDetailDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Car\\CarDetailDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Car\\CarDetailDto.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA0wBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:52:02.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CarDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Car\\CarDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Car\\CarDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Car\\CarDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Car\\CarDto.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwCAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:51:41.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "FileUploadDto.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Common\\FileUploadDto.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Common\\FileUploadDto.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Common\\FileUploadDto.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Common\\FileUploadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:50:58.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Common\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Common\\ApiResponse.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Common\\ApiResponse.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Common\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:50:01.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "PaginatedResult.cs",
+              "DocumentMoniker": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Common\\PaginatedResult.cs",
+              "RelativeDocumentMoniker": "Rental.Application\\DTOs\\Common\\PaginatedResult.cs",
+              "ToolTip": "C:\\Backend\\Rental\\Rental.Application\\DTOs\\Common\\PaginatedResult.cs",
+              "RelativeToolTip": "Rental.Application\\DTOs\\Common\\PaginatedResult.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:49:42.006Z",
+              "EditorCaption": ""
             }
           ]
         }
