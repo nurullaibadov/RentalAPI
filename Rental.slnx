@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Rental.API/Rental.API.csproj" />
+  <Project Path="Rental.Application/Rental.Application.csproj" />
+  <Project Path="Rental.Domain/Rental.Domain.csproj" />
+  <Project Path="Rental.Infrastructure/Rental.Infrastructure.csproj" />
+  <Project Path="Rental.IntegrationTests/Rental.IntegrationTests.csproj" />
+  <Project Path="Rental.Persistence/Rental.Persistence.csproj" />
+  <Project Path="Rental.UnitTests/Rental.UnitTests.csproj" />
+</Solution>
